@@ -296,6 +296,9 @@ const isUA = () => !!(mem.settings && mem.settings.lang === 'ua');
 const nonEn = () => isUr() || isUA();
 const LM = () => isUA() ? UA_M : UR_M, LW = () => isUA() ? UA_W : UR_W;
 const LANGS = [['en', 'English', 'en'], ['ur', 'हिंदी', 'hi'], ['ua', 'اردو', 'ur']];
+// Link codes: ?lang=en, ?lang=hi (Urdu wording in Devanagari), ?lang=ur (Urdu script)
+const langFromUrl = () => { const q = new URLSearchParams(location.search).get('lang'); const m = LANGS.find(l => l[2] === q); return m ? m[0] : null; };
+function syncLangUrl() { try { const u = new URL(location.href); u.searchParams.set('lang', (LANGS.find(l => l[0] === (mem.settings.lang || 'en')) || LANGS[0])[2]); history.replaceState(null, '', u); } catch (e) {} }
 const T = (str, ...a) => (((isUA() ? UA : isUr() ? UR : {})[str]) || str).replace(/\{(\d)\}/g, (_, i) => a[i]);
 
 const $ = s => document.querySelector(s);
@@ -881,7 +884,7 @@ function applyLang() {
   document.querySelectorAll('#tabs button').forEach(b => { b.querySelector('span').textContent = T(b.dataset.v[0].toUpperCase() + b.dataset.v.slice(1)); });
 }
 function setLang(v) {
-  mem.settings.lang = LANGS.some(l => l[0] === v) ? v : 'en'; save(true); applyLang(); renderHero(); renderWarn();
+  mem.settings.lang = LANGS.some(l => l[0] === v) ? v : 'en'; save(true); syncLangUrl(); applyLang(); renderHero(); renderWarn();
   if ($('#ob').innerHTML) renderOb(); else show(view);
 }
 function applyLook() {
@@ -971,7 +974,7 @@ $('#v-settings').addEventListener('click', onSettingsClick);
 $('#v-settings').addEventListener('change', onSettingsChange);
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applyLook);
 
-load(); applyLook(); applyLang(); renderWarn(); renderHero(); show('today');
+load(); { const ul = langFromUrl(); if (ul) { mem.settings.lang = ul; save(true); } } applyLook(); applyLang(); renderWarn(); renderHero(); show('today');
 if (!mem.settings.onboarded) openOnboarding();
 </script>
 <script data-goatcounter="https://roadtoramadan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
