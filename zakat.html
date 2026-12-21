@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#164E60">
+<meta name="description" content="Zakat guide from Road to Ramadan by Basheer Kazi: the basics of Zakat in 5 minutes, following Darul Uloom Deoband rulings.">
+<meta name="author" content="Basheer Kazi">
+<title>Zakat guide · Road to Ramadan</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--teal:#164E60;--teal2:#1f6a80;--gold:#C9A227;--bg:#FBF7EE;--card:#fff;--ink:#1d2b30;--muted:#5f6f74;--line:#e7e0cd;--fs:16px}
+[data-theme=dark]{--bg:#0f1c20;--card:#172a30;--ink:#e9efee;--muted:#9fb1b4;--line:#264048}
+*{box-sizing:border-box}
+html{font-size:var(--fs)}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+html[lang=ur] body{font-family:"Noto Nastaliq Urdu","Jameel Noto Nastaleeq","Noto Naskh Arabic",system-ui,sans-serif;line-height:2}
+.hero{background:linear-gradient(160deg,var(--teal),var(--teal2));color:#fff;padding:18px 16px 22px;border-radius:0 0 22px 22px;padding-inline:max(16px,calc(50% - 306px))}
+.hero .top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.85rem;opacity:.9}
+.hero a{color:inherit;text-underline-offset:2px}
+.hero h1{margin:12px 0 4px;font-size:1.7rem;line-height:1.25}
+.hero p{margin:0;font-size:.92rem;opacity:.92}
+.langs{display:flex;gap:4px;flex:none}
+.langs button{border:0;border-radius:20px;padding:3px 10px;font:inherit;font-size:.78rem;color:#fff;background:transparent;cursor:pointer}
+.langs button.on{background:rgba(255,255,255,.22)}
+main{max-width:640px;margin:0 auto;padding:14px 14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:12px}
+h2{font-size:1.08rem;margin:0 0 6px}
+.card p{margin:6px 0 0}
+.card ul{margin:6px 0 0;padding-inline-start:22px}
+.card li{margin:4px 0}
+.note{color:var(--muted);font-size:.85rem}
+.src summary{font-weight:700;cursor:pointer}
+.src ul{font-size:.85rem}
+.back{display:inline-block;margin-top:6px;color:var(--teal2);font-weight:600}
+[data-theme=dark] .back{color:var(--gold)}
+bdi{unicode-bidi:isolate}
+</style>
+<script>
+// Language and look follow the planner: ?lang=en|hi|ur first, then the language saved in the planner on this device.
+(function () {
+  var mem = {}; try { mem = JSON.parse(localStorage.getItem('road-to-ramadan-v1')) || {}; } catch (e) {}
+  var s = mem.settings || {};
+  var fromApp = { en: 'en', ur: 'hi', ua: 'ur' }[s.lang];
+  var q = new URLSearchParams(location.search).get('lang');
+  window.ZLANG = ['en', 'hi', 'ur'].indexOf(q) >= 0 ? q : (fromApp || 'en');
+  var theme = s.theme || 'auto';
+  var dark = theme === 'dark' || (theme === 'auto' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  if (s.fs) document.documentElement.style.setProperty('--fs', s.fs + 'px');
+})();
+</script>
+</head>
+<body>
+<header class="hero">
+  <div class="top">
+    <a id="topBack" href="./">Road to Ramadan · Basheer Kazi</a>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en">English</button>
+      <button type="button" data-l="hi" lang="hi">हिंदी</button>
+      <button type="button" data-l="ur" lang="ur">اردو</button>
+    </div>
+  </div>
+  <h1 id="ttl">Zakat in 5 minutes</h1>
+  <p id="sub">Following rulings of Darul Ifta, Darul Uloom Deoband (Hanafi)</p>
+</header>
+
+<main>
+
+<!-- ============ English ============ -->
+<article data-lang="en" lang="en" dir="ltr">
+<div class="card"><p>Zakat is 2.5% of your savings, given once a year to people in need. This page covers the basics. For your own case, ask your local alim.</p></div>
+<div class="card"><h2>1. Who pays</h2>
+<p>You pay Zakat if you own savings at or above the nisab, and a full Islamic (lunar) year has passed since you first reached it. Each year, check your total on that same Islamic date.</p></div>
+<div class="card"><h2>2. The nisab (the minimum)</h2>
+<ul><li>Gold: 87.48 grams (about 7.5 tola)</li><li>Silver: 612.36 grams (about 52.5 tola)</li></ul>
+<p>If your savings are a mix of gold, silver and cash, add up their value and compare it with the silver limit. Gold and silver prices change, so check that day’s silver rate when you work it out.</p></div>
+<div class="card"><h2>3. What counts</h2>
+<ul><li>Cash at home and money in the bank</li><li>Gold and silver, including jewellery worn every day. Whoever owns the jewellery pays its Zakat.</li><li>Goods kept for sale in a business</li><li>PPF: the full amount deposited, every year</li></ul>
+<p>The house you live in does not count.</p></div>
+<div class="card"><h2>4. Debts</h2>
+<p>Subtract the money you owe from your total before you work out Zakat.</p></div>
+<div class="card"><h2>5. Working it out</h2>
+<p>Example: cash and bank ₹2,00,000 + gold worth ₹3,00,000 − loan you owe ₹50,000 = ₹4,50,000. That is above the silver nisab, so Zakat is 2.5% of ₹4,50,000, which is ₹11,250. (The amounts are only an example.) Do the sum on paper or your phone’s calculator.</p></div>
+<div class="card"><h2>6. Who can receive</h2>
+<ul><li>Can receive: people in need who own less than the nisab, including needy brothers, sisters and other relatives.</li><li>Cannot receive: anyone who owns the nisab or more; Syed families; your parents and grandparents; your children and grandchildren; your husband or wife.</li></ul></div>
+<div class="card"><h2>7. Before you pay</h2>
+<p>These are the basic rules. For your own case, such as business stock, money you lent to others, or shares, ask your local alim or a Darul Ifta.</p></div>
+<details class="card src"><summary>Sources</summary>
+<p class="note">All rulings are fatwas of Darul Ifta, Darul Uloom Deoband.</p>
+<ul data-fatwas></ul></details>
+</article>
+
+<!-- ============ हिंदी ============ -->
+<article data-lang="hi" lang="hi" dir="ltr" hidden>
+<div class="card"><p>ज़कात आपकी बचत का 2.5% है, जो साल में एक बार ज़रूरतमंद लोगों को दिया जाता है। यह पेज बुनियादी बातें बताता है। अपने मामले के लिए अपने इलाके के आलिम से पूछें।</p></div>
+<div class="card"><h2>1. कौन देता है</h2>
+<p>अगर आपके पास निसाब या उससे ज़्यादा बचत है, और पहली बार निसाब तक पहुँचने के बाद पूरा इस्लामी (चाँद का) साल गुज़र गया है, तो आपको ज़कात देनी है। हर साल उसी इस्लामी तारीख़ पर अपना कुल हिसाब देखें।</p></div>
+<div class="card"><h2>2. निसाब (कम से कम सीमा)</h2>
+<ul><li>सोना: 87.48 ग्राम (लगभग 7.5 तोला)</li><li>चाँदी: 612.36 ग्राम (लगभग 52.5 तोला)</li></ul>
+<p>अगर आपकी बचत में सोना, चाँदी और नकद मिले-जुले हैं, तो सबकी कीमत जोड़ें और चाँदी की सीमा से मिलाएँ। सोने-चाँदी के दाम बदलते रहते हैं, इसलिए हिसाब के दिन का चाँदी का भाव देखें।</p></div>
+<div class="card"><h2>3. किन चीज़ों पर ज़कात है</h2>
+<ul><li>घर में रखा नकद और बैंक में जमा पैसा</li><li>सोना और चाँदी, रोज़ पहने जाने वाले गहने भी। गहने जिसके हैं, ज़कात वही देता है।</li><li>कारोबार में बेचने के लिए रखा माल</li><li>PPF: हर साल पूरी जमा रकम पर</li></ul>
+<p>जिस घर में आप रहते हैं, उस पर ज़कात नहीं है।</p></div>
+<div class="card"><h2>4. कर्ज़</h2>
+<p>ज़कात का हिसाब करने से पहले अपने ऊपर का कर्ज़ कुल रकम से घटा दें।</p></div>
+<div class="card"><h2>5. हिसाब कैसे करें</h2>
+<p>उदाहरण: नकद और बैंक ₹2,00,000 + सोना ₹3,00,000 − कर्ज़ ₹50,000 = ₹4,50,000। यह चाँदी के निसाब से ज़्यादा है, इसलिए ज़कात ₹4,50,000 का 2.5% यानी ₹11,250 है। (रकमें सिर्फ़ उदाहरण के लिए हैं।) हिसाब कागज़ पर या फ़ोन के कैलकुलेटर से करें।</p></div>
+<div class="card"><h2>6. ज़कात कौन ले सकता है</h2>
+<ul><li>ले सकते हैं: वे ज़रूरतमंद जिनके पास निसाब से कम है, ज़रूरतमंद भाई, बहन और दूसरे रिश्तेदार भी।</li><li>नहीं ले सकते: जिनके पास निसाब या उससे ज़्यादा है; सय्यद परिवार; आपके माता-पिता, दादा-दादी और नाना-नानी; आपके बच्चे, पोते-पोतियाँ और नाती-नातिन; आपके पति या पत्नी।</li></ul></div>
+<div class="card"><h2>7. देने से पहले</h2>
+<p>ये बुनियादी नियम हैं। अपने मामले के लिए, जैसे कारोबार का माल, दूसरों को दिया कर्ज़ या शेयर, अपने इलाके के आलिम या दारुल इफ़्ता से पूछें।</p></div>
+<details class="card src"><summary>हवाले</summary>
+<p class="note">ये सभी नियम दारुल उलूम देवबंद के दारुल इफ़्ता के फ़तवों से हैं।</p>
+<ul data-fatwas></ul></details>
+</article>
+
+<!-- ============ اردو ============ -->
+<article data-lang="ur" lang="ur" dir="rtl" hidden>
+<div class="card"><p>زکوٰۃ آپ کی جمع پونجی کا ڈھائی فیصد (2.5%) ہے، جو سال میں ایک بار مستحق لوگوں کو دی جاتی ہے۔ یہ صفحہ بنیادی باتیں بتاتا ہے۔ اپنے مسئلے کے لیے اپنے علاقے کے عالم سے رجوع کریں۔</p></div>
+<div class="card"><h2>1۔ زکوٰۃ کس پر فرض ہے</h2>
+<p>اگر آپ نصاب یا اس سے زیادہ مال کے مالک ہیں، اور پہلی بار صاحبِ نصاب ہونے کے بعد پورا قمری (اسلامی) سال گزر گیا ہے، تو آپ پر زکوٰۃ فرض ہے۔ ہر سال اسی اسلامی تاریخ پر اپنا کل حساب دیکھیں۔</p></div>
+<div class="card"><h2>2۔ نصاب</h2>
+<ul><li>سونا: <bdi>87.48</bdi> گرام (تقریباً ساڑھے سات تولہ)</li><li>چاندی: <bdi>612.36</bdi> گرام (تقریباً ساڑھے باون تولہ)</li></ul>
+<p>اگر آپ کے پاس سونا، چاندی اور نقدی ملی جلی ہیں، تو سب کی قیمت جوڑ کر چاندی کے نصاب سے ملائیں۔ سونے چاندی کے بھاؤ بدلتے رہتے ہیں، اس لیے حساب والے دن کا چاندی کا بھاؤ دیکھیں۔</p></div>
+<div class="card"><h2>3۔ کن چیزوں پر زکوٰۃ ہے</h2>
+<ul><li>گھر میں رکھی نقدی اور بینک میں جمع رقم</li><li>سونا اور چاندی، روزانہ پہنے جانے والے زیورات بھی۔ زیورات جس کی ملکیت ہیں، زکوٰۃ اسی پر ہے۔</li><li>تجارت میں بیچنے کے لیے رکھا مال</li><li><bdi>PPF</bdi>: ہر سال پوری جمع رقم پر</li></ul>
+<p>رہائشی مکان پر زکوٰۃ نہیں ہے۔</p></div>
+<div class="card"><h2>4۔ قرض</h2>
+<p>زکوٰۃ کا حساب کرنے سے پہلے اپنے ذمے کا قرض کل رقم سے گھٹا دیں۔</p></div>
+<div class="card"><h2>5۔ حساب کا طریقہ</h2>
+<p>مثال: نقدی اور بینک <bdi>₹2,00,000</bdi> + سونا <bdi>₹3,00,000</bdi> − قرض <bdi>₹50,000</bdi> = <bdi>₹4,50,000</bdi>۔ یہ چاندی کے نصاب سے زیادہ ہے، لہٰذا زکوٰۃ <bdi>₹4,50,000</bdi> کا ڈھائی فیصد یعنی <bdi>₹11,250</bdi> ہے۔ (رقمیں صرف مثال کے لیے ہیں۔) حساب کاغذ پر یا فون کے کیلکولیٹر سے کریں۔</p></div>
+<div class="card"><h2>6۔ زکوٰۃ کے مستحق</h2>
+<ul><li>دے سکتے ہیں: ان غریب اور ضرورت مند لوگوں کو جن کے پاس نصاب سے کم مال ہے، ضرورت مند بھائی، بہن اور دوسرے رشتہ داروں کو بھی۔</li><li>نہیں دے سکتے: صاحبِ نصاب کو؛ سادات (سید خاندان) کو؛ اپنے والدین، دادا دادی اور نانا نانی کو؛ اپنی اولاد، پوتے پوتیوں اور نواسے نواسیوں کو؛ اپنے شوہر یا بیوی کو۔</li></ul></div>
+<div class="card"><h2>7۔ ادائیگی سے پہلے</h2>
+<p>یہ بنیادی مسائل ہیں۔ اپنی خاص صورت کے لیے، جیسے تجارتی مال، دوسروں کو دیا ہوا قرض یا شیئر، اپنے علاقے کے مفتی یا دارالافتاء سے رجوع کریں۔</p></div>
+<details class="card src"><summary>حوالہ جات</summary>
+<p class="note">یہ تمام مسائل دارالعلوم دیوبند کے دارالافتاء کے فتاویٰ سے لیے گئے ہیں۔</p>
+<ul data-fatwas></ul></details>
+</article>
+
+<p><a class="back" id="back" href="./">← Back to the planner</a></p>
+</main>
+
+<script>
+(function () {
+  var FATWAS = ['987/793/D=09/1436', '1758/B=399/TB=1433', '1167/926/D=10/1434', '2310/H=713/th=1431', '1075/912=D/1430', '2095/H=641/th=1431', '602/562=L/1429'];
+  var UI = {
+    en: { title: 'Zakat guide · Road to Ramadan', h1: 'Zakat in 5 minutes', sub: 'Following rulings of Darul Ifta, Darul Uloom Deoband (Hanafi)', back: '← Back to the planner', fatwa: 'Fatwa', dir: 'ltr' },
+    hi: { title: 'ज़कात गाइड · Road to Ramadan', h1: '5 मिनट में ज़कात', sub: 'दारुल उलूम देवबंद के दारुल इफ़्ता के फ़तवों के मुताबिक़ (हनफ़ी)', back: '← प्लानर पर वापस', fatwa: 'फ़तवा', dir: 'ltr' },
+    ur: { title: 'زکوٰۃ گائیڈ · Road to Ramadan', h1: 'پانچ منٹ میں زکوٰۃ', sub: 'دارالعلوم دیوبند کے دارالافتاء کے فتاویٰ کے مطابق (حنفی)', back: '→ پلانر پر واپس', fatwa: 'فتویٰ', dir: 'rtl' }
+  };
+  document.querySelectorAll('[data-fatwas]').forEach(function (ul) {
+    var l = ul.closest('article').dataset.lang;
+    ul.innerHTML = FATWAS.map(function (f) { return '<li>' + UI[l].fatwa + ' <bdi dir="ltr">' + f + '</bdi></li>'; }).join('');
+  });
+  function setLang(l) {
+    var u = UI[l];
+    document.documentElement.lang = l;
+    document.documentElement.dir = u.dir;
+    document.title = u.title;
+    document.getElementById('ttl').textContent = u.h1;
+    document.getElementById('sub').textContent = u.sub;
+    var back = document.getElementById('back');
+    back.textContent = u.back;
+    document.querySelectorAll('article[data-lang]').forEach(function (a) { a.hidden = a.dataset.lang !== l; });
+    document.querySelectorAll('.langs button').forEach(function (b) { b.classList.toggle('on', b.dataset.l === l); });
+  }
+  document.querySelectorAll('.langs button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      setLang(b.dataset.l);
+      try { history.replaceState(null, '', '?lang=' + b.dataset.l); } catch (e) {}
+    });
+  });
+  setLang(window.ZLANG || 'en');
+})();
+</script>
+<script data-goatcounter="https://roadtoramadan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
